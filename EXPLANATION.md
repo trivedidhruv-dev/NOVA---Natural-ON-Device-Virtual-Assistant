@@ -1,4 +1,4 @@
-# 🌌 NOVA: Multi-Agent AI Productivity Suite
+# 🌌 NOVA: Natural ON-Device Virtual Assistant
 **Project Overview & Technical Explanation**
 
 ## 1. What is NOVA?

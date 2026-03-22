@@ -2,7 +2,9 @@
   <img src="assets/logo.png" alt="NOVA Logo" width="200" style="border-radius: 20%; box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37); padding: 10px; margin-bottom: 20px;"/>
 
   # **NOVA**
-  **Zero-Cost Multi-Agent AI Productivity Orchestrator**
+  **Natural ON-Device Virtual Assistant**
+  
+  *Zero-Cost Multi-Agent AI Productivity Orchestrator*
 
   [![Streamlit](https://img.shields.io/badge/UI-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit)](https://streamlit.io/)
   [![LangGraph](https://img.shields.io/badge/Orchestration-LangGraph-000000?style=for-the-badge)](https://langchain.com/)
