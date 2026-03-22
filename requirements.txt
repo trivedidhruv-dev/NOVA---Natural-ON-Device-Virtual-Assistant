@@ -1,0 +1,10 @@
+streamlit
+langchain
+langchain-core
+langchain-groq
+langchain-ollama
+langchain-community
+duckduckgo-search
+sqlalchemy
+python-dotenv
+langgraph
