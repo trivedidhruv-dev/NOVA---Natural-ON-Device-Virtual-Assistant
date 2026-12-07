@@ -1,0 +1,14 @@
+[theme]
+base = "light"
+primaryColor = "#1F4A39"
+backgroundColor = "#F5F1E8"
+secondaryBackgroundColor = "#EDE7DA"
+textColor = "#1B231F"
+borderColor = "#DDD5C4"
+baseRadius = "6px"
+font = "'Plus Jakarta Sans', sans-serif"
+headingFont = "'Fraunces', serif"
+codeFont = "'JetBrains Mono', monospace"
+
+[client]
+toolbarMode = "minimal"
