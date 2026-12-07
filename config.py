@@ -7,7 +7,7 @@ load_dotenv()
 # API Keys and URLs
 GROQ_API_KEY = os.getenv("GROQ_API_KEY")
 OLLAMA_BASE_URL = os.getenv("OLLAMA_BASE_URL", "http://localhost:11434")
-DEFAULT_MODEL = os.getenv("DEFAULT_MODEL", "llama-3.3-70b-versatile")
+DEFAULT_MODEL = os.getenv("DEFAULT_MODEL", "openai/gpt-oss-120b")
 
 # Email Settings
 EMAIL_ADDRESS = os.getenv("EMAIL_ADDRESS")
